@@ -6,6 +6,20 @@ A free beat-making studio for Windows, Linux and macOS, in the spirit of FL Stud
 
 This first version does the essentials for making a beat. A piano roll, built-in synthesisers, effects and plugin hosting (CLAP) will come later.
 
+## Download
+
+One file per system, from the [latest release](https://github.com/org-helix/hertx/releases/latest):
+
+| System | File | How to install |
+|---|---|---|
+| Windows 10 and 11 (x64) | [`hertx-windows-setup.exe`](https://github.com/org-helix/hertx/releases/latest/download/hertx-windows-setup.exe) | Run it. hertx installs for your account only, without administrator rights, and adds a Start menu entry. `.hertx` files then open in hertx. Uninstall it from Settings → Apps. |
+| macOS 11 or later (Apple Silicon and Intel) | [`hertx-macos.dmg`](https://github.com/org-helix/hertx/releases/latest/download/hertx-macos.dmg) | Open it and drag hertx to Applications. |
+| Linux (x86-64) | [`hertx-linux.AppImage`](https://github.com/org-helix/hertx/releases/latest/download/hertx-linux.AppImage) | Make it executable (`chmod +x hertx-linux.AppImage`, or Properties → Allow executing as program), then run it. |
+
+The downloads are not code-signed yet:
+- Windows: SmartScreen may show "Windows protected your PC". Choose **More info → Run anyway**.
+- macOS: the first time, macOS refuses to open the app. Go to **System Settings → Privacy & Security** and choose **Open Anyway** (or run `xattr -dr com.apple.quarantine /Applications/hertx.app`).
+
 ## Features
 
 - **Helix kit**: kick, clap, snare, closed and open hats, rim, tom and an 808, synthesised by hertx itself (no third-party samples, nothing to license). A new project starts with the kit on the rack and a first beat.
