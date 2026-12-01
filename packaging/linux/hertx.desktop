@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=hertx
+GenericName=Beat maker
+GenericName[fr]=Studio de beats
+Comment=Make beats: channel rack, step sequencer, patterns, mixer, WAV export
+Comment[fr]=Faites des beats : channel rack, séquenceur pas à pas, patterns, mixeur, export WAV
+Exec=hertx %f
+Icon=hertx
+Terminal=false
+Categories=AudioVideo;Audio;Music;Sequencer;
+Keywords=music;beat;drum;sequencer;daw;sampler;musique;batterie;séquenceur;
+StartupWMClass=hertx

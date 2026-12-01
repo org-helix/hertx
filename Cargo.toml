@@ -1,0 +1,39 @@
+[package]
+name = "hertx"
+version = "0.1.0"
+edition = "2024"
+description = "Free beat-making studio: channel rack, step sequencer, patterns, mixer, WAV export."
+repository = "https://github.com/org-helix/hertx"
+license = "GPL-3.0-only"
+
+[dependencies]
+eframe = { version = "0.37", features = ["persistence"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+rfd = "0.18"
+sys-locale = "0.3"
+# Audio output (WASAPI, CoreAudio, ALSA).
+cpal = "0.18.2"
+# Lock-free queues between the interface and the audio thread.
+rtrb = "0.4.1"
+# Sample decoding (WAV, AIFF, FLAC, MP3, Ogg Vorbis) and WAV export.
+symphonia = { version = "0.6.1", default-features = false, features = ["wav", "pcm", "flac", "mp3", "ogg", "vorbis", "aiff", "adpcm"] }
+hound = "3.5.1"
+
+# Icon and version information in hertx.exe.
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"
+
+# Keep debug builds usable: optimise dependencies (decoders, egui).
+[profile.dev.package."*"]
+opt-level = 2
+
+# The audio engine itself runs in real time: optimise it in debug builds too.
+[profile.dev]
+opt-level = 1
