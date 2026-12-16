@@ -31,7 +31,7 @@ The downloads are not code-signed yet:
 - **Browser**: the Helix kit and your own sample folders (WAV, AIFF, FLAC, MP3, Ogg Vorbis). Click to listen, double-click or drag to the rack to use. Files and folders can also be dropped on the window.
 - **Projects**: `.hertx` files (JSON). Samples in the project's folder are stored with relative paths, so the folder can be moved or shared as a whole. Unsaved changes are marked in the title bar and asked about before closing.
 - **Undo / redo** for every edit (a knob drag is a single step).
-- **WAV export** (`Ctrl+E`): the song in Song mode, the selected pattern otherwise, plus the ring-out of the last notes; 16-bit, 24-bit or 32-bit float at 44.1 kHz.
+- **WAV export** (`Ctrl+E`): the song in Song mode, the selected pattern otherwise, plus up to four seconds for the last notes to ring out. Samples still playing after that are cut off. Exports are 16-bit, 24-bit or 32-bit float at 44.1 kHz.
 - **Themes and languages**: dark (default) or light, French (default) or English, under **View**. Both are remembered.
 
 ## Shortcuts
